@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="64" height="64" alt="a2h-mcp logo">
+
 # a2h-mcp
 
 Lets agents message you on Telegram, and you answer them. Two tools:
